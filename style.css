@@ -76,3 +76,23 @@ nav .w{height:58px}
 .btn{height:clamp(46px,6.2vh,56px);font-size:1.05rem}
 .hero .err,#hint{min-height:0;margin:8px 0 0}
 .more{position:absolute;left:50%;bottom:clamp(12px,2.5vh,24px);transform:translateX(-50%);margin:0;padding:0 22px;height:52px;font-size:1.05rem;white-space:nowrap}
+
+/* v3: sizes matched to Muse (measured at 125% display scale) */
+nav .w{max-width:none;height:64px;padding:0 clamp(16px,6.8vw,104px)}
+.lg{font-size:.95rem}.lg img{width:28px;height:28px}
+.login{height:36px;padding:0 17px;display:inline-flex;align-items:center;font-size:.92rem}
+.hero{min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);padding:13px 22px 80px}
+.mascot{height:88px;width:auto;margin:0 0 30px}
+.hero h1{font-size:clamp(1.9rem,min(4.4vw,9vh),4.2rem);text-wrap:balance;max-width:13em}
+.join{width:min(408px,100%);margin-top:56px}
+.lab{font-size:1rem;margin:0 0 14px}
+.hero .wl,.cta .wl{gap:10px;max-width:408px;margin-left:auto;margin-right:auto}
+.hero .wl input,.cta .wl input{height:54px;font-size:1rem;padding:0 16px}
+.note{font-size:.75rem;line-height:1.35;margin:0 0 4px}.note a{color:var(--o);text-decoration:none;font-weight:600}.note a:hover{text-decoration:underline}
+.btn{height:44px;font-size:1rem;font-weight:600}
+.more{height:42px;padding:0 18px;font-size:.9rem;gap:6px;bottom:18px;opacity:0;animation:mf .8s ease 1s forwards}
+.more svg{width:14px;height:14px}
+@keyframes mf{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}
+@media(max-height:700px){.mascot{height:68px;margin-bottom:20px}.join{margin-top:30px}}
+@media(prefers-reduced-motion:reduce){.more{opacity:1!important}}
+.legal h2{scroll-margin-top:80px}
