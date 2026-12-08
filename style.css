@@ -111,6 +111,6 @@ nav .w{max-width:none;height:64px;padding:0 clamp(16px,6.8vw,104px)}
 @media(max-height:700px){.hero{padding-top:6px}.mascot{height:84px}}
 
 /* v6: mascot sits lower, closer to headline */
-.hero{padding-top:26px}
+.hero{padding-top:22px}
 .mascot{margin-bottom:-10px}
 @media(max-height:700px){.hero{padding-top:14px}.mascot{margin-bottom:-4px}}
