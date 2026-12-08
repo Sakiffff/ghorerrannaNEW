@@ -1,5 +1,5 @@
 // Paste your Google Apps Script Web App URL here (see README):
-const ENDPOINT = "";
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbyZfzRkoNweszHqbQSJ0kqcyKgbOeEsG0grCESfQWzVh7CbtCAxg6ihv9sG2_EEoy5D/exec";
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const KEY = "gr_waitlisted", reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 document.documentElement.classList.add("js");
