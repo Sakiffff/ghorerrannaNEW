@@ -20,7 +20,7 @@ try { if (localStorage.getItem(KEY)) joined(); } catch (e) {}
 
 $$(".wl").forEach(f => f.addEventListener("submit", async ev => {
   ev.preventDefault();
-  const email = f.email.value.trim(), area = f.area.value.trim(), err = f.parentElement.querySelector(".err"), b = f.querySelector("button");
+  const email = f.email.value.trim(), area = "", err = f.parentElement.querySelector(".err"), b = f.querySelector("button");
   if (f.website.value) { joined(); return; }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = "Enter a valid email, like you@example.com."; f.email.focus(); return; }
   if (!ENDPOINT) { err.textContent = "Waitlist isn’t connected yet. Please try again soon."; return; }
@@ -38,5 +38,5 @@ $$(".login").forEach(a => a.addEventListener("click", ev => {
   scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
   try { if (localStorage.getItem(KEY)) { $("#hint").textContent = ""; return; } } catch (e) {}
   $("#hint").textContent = "Accounts aren’t open yet. Enter your email to join the waitlist and we’ll let you in at launch.";
-  setTimeout(() => $("#email").focus({ preventScroll: true }), reduce ? 0 : 500);
+  setTimeout(() => $(".wl input[name=email]").focus({ preventScroll: true }), reduce ? 0 : 500);
 }));

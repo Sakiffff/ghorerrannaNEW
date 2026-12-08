@@ -11,31 +11,33 @@
 <body id="top">
 <nav><div class="w"><a class="lg" href="/"><img src="assets/logo.png" alt="">GhorerRanna</a><a class="login" href="#top">Log in</a></div></nav>
 <main>
-<header class="hero w">
-<img class="mas" src="assets/chef-mascot.png" alt="" onerror="this.remove()">
-<h1>Automate your daily meals, forever.</h1>
-<p class="sub">Tell us what you like once. A home chef in your neighbourhood decides what to cook and sends it. No cooking, no ordering, no deciding.</p>
-<form class="wl" novalidate><input name="email" type="email" inputmode="email" autocomplete="email" placeholder="Your email" aria-label="Email" required><input class="ar" name="area" type="text" autocomplete="address-level2" placeholder="Your area (optional), e.g. Goran, Dhaka" aria-label="Your area"><input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><button class="btn" type="submit">Join the waitlist</button></form>
+<header class="hero">
+<img class="mark" src="assets/logo.png" alt="GhorerRanna">
+<h1>Automate your <span class="av"><img src="assets/chef-mascot.png" alt="" onerror="this.parentNode.remove()"></span> daily meals, forever <img class="em" src="assets/emoji/1f35b.png" alt=""></h1>
+<div class="join">
+<p class="lab">Join the waitlist</p>
+<form class="wl" novalidate><input name="email" type="email" inputmode="email" autocomplete="email" placeholder="Email" aria-label="Email" required><p class="note">We’ll only email you when we reach your area.</p><input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><button class="btn" type="submit">Join the waitlist</button></form>
 <div class="ok" hidden>You’re waitlisted ✓<small>We’ll email you when we reach your area.</small></div>
 <p class="err" role="status" aria-live="polite"></p><p id="hint" role="status"></p>
-<div class="row" aria-hidden="true"><span class="gi" style="--c1:#FFC94D;--c2:#F09603">🍛</span><span class="gi" style="--c1:#9BE37B;--c2:#2FA84F">🥗</span><span class="gi" style="--c1:#FF9A8B;--c2:#E2452F">🍲</span><span class="gi" style="--c1:#8FD3FF;--c2:#2F7DE1">🍳</span></div>
+</div>
+<a class="more" href="#how">Learn more <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v12M3 9l5 5 5-5"/></svg></a>
 </header>
 
-<section><div class="w demo">
+<section id="how"><div class="w demo">
 <div class="rv"><h2>Fill in a few questions. Then forget about food.</h2><p class="lead">That’s the whole product. Your chef remembers what you told them.</p>
 <ol class="steps"><li><span class="n">1</span><div><b>Tell us your tastes</b><span>Household size, foods to avoid, spice level, meal times.</span></div></li><li><span class="n">2</span><div><b>Get matched with a home chef</b><span>Someone a few lanes away, who always knows your preferences.</span></div></li><li><span class="n">3</span><div><b>Meals show up, every day</b><span>Your chef picks, cooks and sends. You pay one monthly bill.</span></div></li></ol></div>
 <div class="rv"><div class="phone"><div class="scr">
 <div class="s"><h3>Your preferences</h3><p>Takes about two minutes.</p><div class="f"><em>Household</em>2 adults</div><div class="f"><em>Please avoid</em>Beef, prawn</div><div class="f"><em>Meal times</em>1:00 pm · 8:30 pm</div><div class="f"><em>Spice</em>Medium</div></div>
-<div class="s"><h3>You’ve got a chef</h3><p>Matched to your lane.</p><div class="chef"><span class="gi" style="--c1:#FFC94D;--c2:#F09603">👩‍🍳</span><div><b>Chef Rina</b><br><small>4 lanes away</small></div></div><div class="f"><em>She already knows</em>No beef or prawn, medium spice</div><span class="tag">Example</span></div>
-<div class="s"><h3>Today’s lunch</h3><p>Chosen by your chef.</p><div class="chef"><span class="gi" style="--c1:#9BE37B;--c2:#2FA84F">🍛</span><div><b>Dal, rice, lau ghonto</b><br><small>Arriving 1:00 pm</small></div></div><div class="bar"><i></i></div><span class="tag">Example</span></div>
+<div class="s"><h3>You’ve got a chef</h3><p>Matched to your lane.</p><div class="chef"><span class="gi" style="--c1:#FFC94D;--c2:#F09603"><img src="assets/emoji/1f469-200d-1f373.png" alt=""></span><div><b>Chef Rina</b><br><small>4 lanes away</small></div></div><div class="f"><em>She already knows</em>No beef or prawn, medium spice</div><span class="tag">Example</span></div>
+<div class="s"><h3>Today’s lunch</h3><p>Chosen by your chef.</p><div class="chef"><span class="gi" style="--c1:#9BE37B;--c2:#2FA84F"><img src="assets/emoji/1f35b.png" alt=""></span><div><b>Dal, rice, lau ghonto</b><br><small>Arriving 1:00 pm</small></div></div><div class="bar"><i></i></div><span class="tag">Example</span></div>
 </div></div></div></div></section>
 
 <section class="soft"><div class="w"><h2 class="rv">Why you can trust it</h2><p class="lead rv">Home-cooked food only works when it’s personal, close and reliable.</p>
 <div class="cards">
-<div class="card rv"><span class="gi" style="--c1:#FFC94D;--c2:#F09603">👩‍🍳</span><h3>Real home chefs</h3><p>People cooking in their own kitchens, matched to you by our team.</p></div>
-<div class="card rv"><span class="gi" style="--c1:#8FD3FF;--c2:#2F7DE1">📍</span><h3>A few lanes away</h3><p>We launch one neighbourhood at a time, so food is fresh and delivery stays close.</p></div>
-<div class="card rv"><span class="gi" style="--c1:#FF9A8B;--c2:#E2452F">🧠</span><h3>Your chef remembers</h3><p>Your tastes stay on file, and every meal gets feedback so it keeps improving.</p></div>
-<div class="card rv"><span class="gi" style="--c1:#9BE37B;--c2:#2FA84F">🧾</span><h3>One simple bill</h3><p>Monthly, like any utility. No daily payments or ordering.</p></div></div>
+<div class="card rv"><span class="gi" style="--c1:#FFC94D;--c2:#F09603"><img src="assets/emoji/1f469-200d-1f373.png" alt=""></span><h3>Real home chefs</h3><p>People cooking in their own kitchens, matched to you by our team.</p></div>
+<div class="card rv"><span class="gi" style="--c1:#8FD3FF;--c2:#2F7DE1"><img src="assets/emoji/1f4cd.png" alt=""></span><h3>A few lanes away</h3><p>We launch one neighbourhood at a time, so food is fresh and delivery stays close.</p></div>
+<div class="card rv"><span class="gi" style="--c1:#FF9A8B;--c2:#E2452F"><img src="assets/emoji/1f9e0.png" alt=""></span><h3>Your chef remembers</h3><p>Your tastes stay on file, and every meal gets feedback so it keeps improving.</p></div>
+<div class="card rv"><span class="gi" style="--c1:#9BE37B;--c2:#2FA84F"><img src="assets/emoji/1f9fe.png" alt=""></span><h3>One simple bill</h3><p>Monthly, like any utility. No daily payments or ordering.</p></div></div>
 <div class="tw rv"><table><thead><tr><th></th><th>Ordering out</th><th>Mess or tiffin</th><th>GhorerRanna</th></tr></thead><tbody>
 <tr><td>Who decides the meal</td><td>You, every time</td><td>A fixed menu</td><td>Your chef, using your preferences</td></tr>
 <tr><td>Knows your tastes</td><td>No</td><td>Rarely</td><td>Yes, and it keeps learning</td></tr>
@@ -51,7 +53,7 @@
 <details><summary>What do you do with my email?</summary><p>We only use it to tell you when we launch in your area. Read the <a href="privacy.html">Privacy Policy</a>.</p></details></div></section>
 
 <section class="soft cta"><div class="w"><h2 class="rv">Want to try?</h2><p class="sub rv">Join the waitlist and be first to know when we reach your area.</p>
-<form class="wl" novalidate><input name="email" type="email" inputmode="email" autocomplete="email" placeholder="Your email" aria-label="Email" required><input class="ar" name="area" type="text" autocomplete="address-level2" placeholder="Your area (optional), e.g. Goran, Dhaka" aria-label="Your area"><input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><button class="btn" type="submit">Join the waitlist</button></form>
+<form class="wl" novalidate><input name="email" type="email" inputmode="email" autocomplete="email" placeholder="Email" aria-label="Email" required><input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><button class="btn" type="submit">Join the waitlist</button></form>
 <div class="ok" hidden>You’re waitlisted ✓<small>We’ll email you when we reach your area.</small></div>
 <p class="err" role="status" aria-live="polite"></p></div></section>
 </main>
