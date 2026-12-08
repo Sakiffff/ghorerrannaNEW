@@ -59,3 +59,20 @@ nav{border-bottom:0}.login{background:var(--o);color:#fff;border:0;padding:11px 
 .btn{height:56px;border-radius:999px;font-size:1.08rem;background:var(--o);box-shadow:none}.btn:hover{background:var(--od)}.cta .wl{flex-direction:column;flex-wrap:nowrap;gap:14px;max-width:510px}
 .more{margin-top:auto;display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;background:#F3F1EE;text-decoration:none;font-weight:600;font-size:.98rem}.more:hover{background:#ECE8E2}
 .gi img{width:54%;height:54%;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 2px 2px rgba(0,0,0,.22))}
+
+/* Muse-sized hero: everything fits on the first screen */
+nav .w{height:58px}
+.lg{font-size:.98rem;gap:9px}.lg img{width:30px;height:30px;border-radius:8px}
+.login{font-size:.95rem;padding:10px 20px}
+.hero{position:relative;min-height:calc(100vh - 58px);min-height:calc(100svh - 58px);padding:clamp(10px,3vh,30px) 22px 90px;justify-content:flex-start}
+.mark{width:clamp(56px,9vh,84px);height:clamp(56px,9vh,84px);border-radius:22%;margin:0 0 clamp(18px,4.5vh,44px);box-shadow:0 10px 24px rgba(240,150,3,.28)}
+.hero h1{font-size:clamp(1.9rem,min(4.4vw,8.6vh),5.25rem);line-height:1.1;letter-spacing:-.035em;font-weight:600;max-width:12.5em}
+.av{width:.95em;height:.95em}.em{width:.75em;height:.75em}
+.join{margin-top:clamp(24px,8vh,74px);width:min(510px,100%)}
+.lab{font-size:1.1rem;margin:0 0 clamp(12px,2.8vh,24px)}
+.hero .wl,.cta .wl{gap:12px}
+.hero .wl input,.cta .wl input{height:clamp(52px,7.6vh,68px);font-size:1.05rem;padding:0 24px}
+.note{font-size:.82rem;margin:0}
+.btn{height:clamp(46px,6.2vh,56px);font-size:1.05rem}
+.hero .err,#hint{min-height:0;margin:8px 0 0}
+.more{position:absolute;left:50%;bottom:clamp(12px,2.5vh,24px);transform:translateX(-50%);margin:0;padding:0 22px;height:52px;font-size:1.05rem;white-space:nowrap}
