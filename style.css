@@ -104,3 +104,8 @@ nav .w{max-width:none;height:64px;padding:0 clamp(16px,6.8vw,104px)}
 @media(max-height:700px){.hero{padding-top:22px}.mascot{margin-bottom:4px}}
 .btn{padding:0 24px;display:inline-flex;align-items:center;justify-content:center;line-height:1}
 .hero .wl input:focus,.cta .wl input:focus,.hero .wl input:focus-visible,.cta .wl input:focus-visible{outline:none;box-shadow:0 0 0 1px var(--o)}
+
+/* v5: bigger mascot, same bottom edge */
+.hero{padding-top:12px}
+.mascot{height:116px}
+@media(max-height:700px){.hero{padding-top:6px}.mascot{height:84px}}
