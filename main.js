@@ -26,10 +26,11 @@ $$(".wl").forEach(f => f.addEventListener("submit", async ev => {
   if (!ENDPOINT) { err.textContent = "Waitlist isn’t connected yet. Please try again soon."; return; }
   b.disabled = true; err.textContent = "";
   try {
-    await fetch(ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ email, area, source: location.href }) });
+    const r = await fetch(ENDPOINT, { method: "POST", body: new URLSearchParams({ email, area, source: location.href }) });
+    if ((await r.text()).trim() !== "ok") throw new Error("not saved");
     try { localStorage.setItem(KEY, "1"); } catch (e) {}
     joined();
-  } catch (e) { err.textContent = "Couldn’t save that. Check your connection and try again."; }
+  } catch (e) { err.textContent = "Couldn’t save that right now. Please try again in a minute."; console.error("Waitlist error:", e); }
   finally { b.disabled = false; }
 }));
 
